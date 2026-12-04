@@ -1,0 +1,75 @@
+
+--- Note saved at 2026-12-04 09:49 ---
+AI ENGINEER IN-DEMAND SKILLS 2026 (research summary)
+
+SOURCES: secondtalent.com (Lightcast 2026 data), aitalentreport.blog (50K job postings, June 2026), Forbes (Aug 2026), tripleten.com, futurense.com, novelvista.com, scaler.com, techgig.com, upgrad.com. Findings are drawn from search result snippets, not full articles.
+
+TOP IN-DEMAND SKILLS
+1. Python - most in-demand specialized skill per Lightcast 2026 data (about 258,674 US job postings, up nearly 30% from 2024). Used by roughly 9 in 10 AI/ML engineers.
+2. Large Language Models (LLMs) - listed as a required skill in about 64% of AI roles in one 50K-posting scrape, the highest single-skill demand since the 2022 generative AI surge.
+3. Machine learning fundamentals.
+4. Data analysis.
+5. Prompt engineering.
+6. AI governance and evaluation (evals).
+
+SKILLS RELATED TO BUILDING AI AGENTS (agentic AI)
+- Agentic AI design itself is surging in demand (Forbes, 2026).
+- Tool use / function calling: connecting models to external APIs and tools.
+- Retrieval-Augmented Generation (RAG).
+- Multi-agent system design and orchestration.
+- Agent frameworks and tooling for building autonomous AI systems.
+- Evaluation of agent behavior (evals) and governance.
+- Prompt engineering for agentic workflows (agentic prompting patterns).
+- Python and LLM expertise, which underpin agent development.
+
+SUMMARY: Python, LLM expertise, and machine learning are the core foundation. Agent-specific skills center on tool use, RAG, multi-agent orchestration, agent frameworks, and evals/governance.
+
+--- Note saved at 2026-12-04 10:05 ---
+Research: Most in-demand skills for software engineers in 2027
+
+Sources (search snippets only):
+- Analytics Insight, '2027 Tech Careers: Top Skills and Roles Employers Want': AI, cybersecurity, and related roles drive tech hiring.
+- ITCareerFinder, 'Most In-Demand IT and Tech Skills for 2027': AI, cybersecurity, cloud, and data skills.
+- Masai School, 'Software Engineering Skills 2027: Job-Ready Roadmap': programming fundamentals in one language, data structures and algorithms, SQL, Git, cloud and deployment basics, secure coding, and using AI coding tools while reviewing every line of output.
+- Research.com, '2027 Which Software Engineering Specializations Have the Best Job Outlook': highlights specializations with the strongest growth.
+- Analytics Insight, '10 Emerging Tech Skills Shaping Jobs in 2027': AI, cybersecurity, robotics, IoT, quantum computing.
+
+Consistent themes:
+1. AI skills, including building with AI and using AI coding tools while reviewing output.
+2. Cybersecurity and secure coding.
+3. Cloud and deployment (cloud platforms, CI/CD basics).
+4. Data skills (SQL, data structures and algorithms).
+5. Solid programming fundamentals in one language, plus Git.
+Emerging areas to watch: IoT, robotics, quantum computing (less certain for mainstream software roles).
+
+Caveat: Based on search snippets from 2026 articles; these are forecasts, not verified outcomes.
+
+--- Note saved at 2026-12-04 10:07 ---
+Research topic: Most in-demand skills for software engineers in 2027
+
+Sources found (search snippets only; full articles not read):
+- analyticsinsight.net, '2027 Tech Careers: Top Skills and Roles Employers Want': covers AI careers, cybersecurity roles, and hiring trends.
+- itcareerfinder.com, 'Most In-Demand IT and Tech Skills for 2027': lists AI, cybersecurity, cloud, and data as top skills.
+- research.com, '2027 Most Valuable Skills You Build in a Software Engineering Degree': focuses on skills that map to careers.
+- masaischool.com, 'Software Engineering Skills 2027: Job-Ready Roadmap': recommends programming fundamentals in one language, data structures and algorithms, SQL, Git, cloud and deployment basics, secure coding, and using AI coding tools while reviewing all output.
+- research.com, '2027 Most In-Demand Software Engineering Master's Specializations'.
+
+Key themes across sources:
+1. AI and machine learning skills, including using AI coding tools responsibly.
+2. Cloud computing and deployment.
+3. Cybersecurity and secure coding.
+4. Data skills, especially SQL.
+5. Core fundamentals: one programming language, data structures and algorithms, Git.
+
+Limitations: Two follow-up searches returned no results, so findings rest on one successful search and snippet text only. Sources are dated late 2026 and are predictions, not verified 2027 hiring data. Full articles should be read before relying on specific claims or salary figures.
+
+--- Note saved at 2026-12-04 10:07 ---
+Research: How many days until Ramadan 2027?
+
+Today's date: 2026-12-04 (from get_current_date).
+
+Findings from web search: Ramadan 2027 is expected to start on Monday, February 8, 2027 (per islamiccalc.com, islamy.app, hdfund.org). Some sources (anycalendar.org) give March 9 as the end, and the start date depends on moon sighting and may shift by a day.
+
+Calculation: Dec 4, 2026 to Feb 8, 2027 = 27 (rest of Dec) + 31 (Jan) + 8 (Feb) = 66 days.
+
+Answer: About 66 days until Ramadan 2027 (expected start Feb 8, 2027, subject to moon sighting).

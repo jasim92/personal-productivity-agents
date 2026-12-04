@@ -103,8 +103,8 @@ def call_llm(messages, api_key, model="claude-haiku-5.5"):
     """
 
     # Build the system prompt that explains available tools
-    system_prompt = """You are a helpful assistant that can use tools to answer questions.
-
+    system_prompt = """You are a helpful assistant that can use tools to answer questions. You MUST use the provided tools to answer. 
+Never answer from your own knowledge. You can only answer from your own knowledge if you require the date of any major festivals or holidays.
 Available tools:
 """
     for tool in TOOL_DESCRIPTIONS:
