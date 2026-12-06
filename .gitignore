@@ -3,6 +3,9 @@
 *.env
 .env.*
 
+# Agent long-term memory (personal data - keep local)
+memory.json
+
 # Python
 __pycache__/
 *.py[cod]
